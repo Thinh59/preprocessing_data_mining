@@ -1,0 +1,3 @@
++ New Plant Diseases Dataset: https://www.kaggle.com/datasets/phctmtjj/plant-disease-preprocessed-hsv
++ Adult Census Income: https://www.kaggle.com/datasets/phctmtjj/adult-census-preprocessed
++ IMDB Dataset of 50K Movie Reviews: https://www.kaggle.com/datasets/phctmtjj/imdb-preprocessed-50k
