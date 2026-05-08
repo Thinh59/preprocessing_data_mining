@@ -460,7 +460,7 @@ model = SentenceTransformer('all-MiniLM-L6-v2', device='cuda')
 
 **Course:** Khai Thác Dữ Liệu Và Ứng Dụng (Data Mining & Applications)  
 **Institution:** HCM City University of Technology  
-**Semester:** 2024-2025
+**Semester:** 2025-2026
 
 If you use this project for research, please cite:
 ```bibtex
