@@ -464,10 +464,10 @@ model = SentenceTransformer('all-MiniLM-L6-v2', device='cuda')
 
 If you use this project for research, please cite:
 ```bibtex
-@lab{DataProcessingLab2024,
+@lab{DataProcessingLab2026,
   title={Data Processing & Data Mining Lab - Comprehensive Analysis},
   author={Bang My Linh and Phan Huynh Chau Thinh and Nguyen Gia Bao and Lai Nguyen Hong Thanh},
-  year={2024-2025},
+  year={2025-2026},
   school={HCM City University of Technology}
 }
 ```
