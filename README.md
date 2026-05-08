@@ -1,7 +1,7 @@
 # Data Processing & Data Mining Lab - Comprehensive Analysis
 
 **Course:** Khai Thác Dữ Liệu Và Ứng Dụng (Data Mining & Applications)  
-**Year:** 2024-2025 | **School:** HCM City University of Technology
+**Year:** 2025-2026 | **School:** HCM City University of Technology
 
 ---
 
